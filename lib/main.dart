@@ -68,7 +68,7 @@ class _HomePageState extends State<HomePage> {
               child: Padding(
                 padding: EdgeInsets.only(left: 20),
                 child: Text(
-                  'YAZI',
+                  'Ddnet الخوف~stingray',
                   style: TextStyle(
                     color: Colors.white,
                     fontSize: 28,
